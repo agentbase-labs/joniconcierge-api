@@ -1,0 +1,21 @@
+{
+  "name": "joni-concierge-backend",
+  "version": "0.1.0",
+  "description": "Joni Concierge — Phase A backend (request intake + ops + notify)",
+  "private": true,
+  "type": "module",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "migrate": "node src/migrate.js",
+    "test": "node --test test/"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "pg": "^8.13.1"
+  }
+}
